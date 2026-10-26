@@ -327,13 +327,3 @@ deffuant-opinion-dynamics/
 ```
 
 ---
-
-## What this project explores
-
-<p align="center">
-  <b>How can repeated local compromise create global social structure?</b>
-</p>
-
-<p align="center">
-  bounded confidence · emergent clustering · agent-based simulation · spatial interaction · heterogeneous agents
-</p>
